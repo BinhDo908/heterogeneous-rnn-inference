@@ -63,7 +63,7 @@ python phase3_parallel_hc.py  # ~1 phút  — CPU‖GPU chạy SONG SONG thật,
 
 > **Lưu ý môi trường (đã nhúng sẵn trong code):** các script tự set `KMP_DUPLICATE_LIB_OK`,
 > UTF-8 stdout, và trỏ ONNXRuntime tới CUDA DLLs trong `torch/lib` (nếu thiếu, ORT âm thầm
-> chạy CPU → mọi số "GPU" sẽ sai). Chỉ cần chọn đúng interpreter anaconda3 rồi bấm Run.
+> chạy CPU → mọi số "GPU" sẽ sai). Chỉ cần chọn đúng interpreter anaconda3 là chạy được.
 
 ---
 
@@ -119,6 +119,18 @@ ONNX model
 
 ---
 
+## Kết quả thực nghiệm
+
+**Phase 2 — Chrion HC vs GPU-only** (latency & GPU memory, đối chiếu paper Table 6):
+
+![Phase 2 — so sánh latency và GPU memory](results/phase2_comparison.png)
+
+**Phase 3 — Thực thi song song dị cấu CPU‖GPU thật** (đo wall-clock; quét số lõi CPU để cân bằng giữa đóng góp của CPU và tranh chấp GPU host):
+
+![Phase 3 — throughput CPU song song GPU](results/phase3_parallel.png)
+
+---
+
 ## Công thức chính từ paper
 
 **Latency tổng (Eq.1):**
@@ -140,7 +152,7 @@ minimize L + α×M
 
 ## Hardware tham chiếu
 
-| | Paper | Máy bạn |
+| | Paper | Cấu hình của tôi |
 |---|---|---|
 | GPU | RTX 1080Ti (12GB) | RTX 5060 |
 | CPU | Intel Xeon E5-2685 v3 (24 cores) | CPU local |
