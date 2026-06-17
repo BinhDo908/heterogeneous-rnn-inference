@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.conda/
+
+# Large / regenerable model artifacts (see setup.bat + phase1_train.py)
+models/*.pt
+models/*.onnx
+models/*.onnx.data
+models/glove*
+
+# Editor / IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Local AI handoff notes (not part of the project)
+BAO_CAO_HANDOFF.txt
+TONG_HOP_KET_QUA.txt
+
+# Backups
+*.bak

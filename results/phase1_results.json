@@ -1,0 +1,36 @@
+{
+  "pattern": "GPU_only_baseline",
+  "latency_mean_ms": 1.9829115520715714,
+  "latency_std_ms": 0.24329863131405424,
+  "latency_p50_ms": 1.9109919667243958,
+  "latency_p95_ms": 2.3416880130767814,
+  "latency_p99_ms": 2.864860849380493,
+  "gpu_mem_peak_mb": 96.716796875,
+  "accuracy": 0.89348,
+  "f1_score": 0.893518333399976,
+  "bench_runs": 1000,
+  "input_shape": [
+    8,
+    96
+  ],
+  "config": {
+    "num_layers": 3,
+    "batch_size": 32,
+    "io_size": 128,
+    "seq_len": 400,
+    "vocab_size": 20000,
+    "embed_dim": 100,
+    "num_classes": 2,
+    "epochs": 10,
+    "lr": 0.0002,
+    "dropout": 0.5,
+    "bench_batch": 8,
+    "bench_seq": 96,
+    "warmup_runs": 50,
+    "bench_runs": 1000
+  },
+  "paper_reference": {
+    "latency_ms": 59.3,
+    "gpu_mem_mb": 1643.0
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "request_batch": 16,
+  "seq_len": 96,
+  "duration_s": 2.0,
+  "gpu_sess_threads": 1,
+  "throughput_gpu": 976.0,
+  "best_cpu_cores": 6,
+  "throughput_hc_best": 1352.0,
+  "speedup_vs_gpu": 1.3852459016393444,
+  "overlap_efficiency_pct": 82.84313725490196,
+  "sweep": [
+    {
+      "cpu_cores": 1,
+      "tput_cpu": 360.0,
+      "tput_hc": 912.0,
+      "gpu_hc": 90,
+      "cpu_hc": 24,
+      "delta_vs_gpu": -6.5573770491803245
+    },
+    {
+      "cpu_cores": 2,
+      "tput_cpu": 328.0,
+      "tput_hc": 1064.0,
+      "gpu_hc": 91,
+      "cpu_hc": 42,
+      "delta_vs_gpu": 9.016393442622949
+    },
+    {
+      "cpu_cores": 3,
+      "tput_cpu": 456.0,
+      "tput_hc": 1200.0,
+      "gpu_hc": 91,
+      "cpu_hc": 59,
+      "delta_vs_gpu": 22.95081967213115
+    },
+    {
+      "cpu_cores": 4,
+      "tput_cpu": 480.0,
+      "tput_hc": 1176.0,
+      "gpu_hc": 87,
+      "cpu_hc": 60,
+      "delta_vs_gpu": 20.491803278688515
+    },
+    {
+      "cpu_cores": 6,
+      "tput_cpu": 656.0,
+      "tput_hc": 1352.0,
+      "gpu_hc": 86,
+      "cpu_hc": 83,
+      "delta_vs_gpu": 38.524590163934434
+    }
+  ]
+}

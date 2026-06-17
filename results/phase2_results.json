@@ -1,0 +1,58 @@
+{
+  "patterns": {
+    "GPU_only": {
+      "latency_mean_ms": 16.30465011112392,
+      "latency_p95_ms": 19.169620075263083,
+      "gpu_mem_mb_eq4_allgpu": 99.60951599999996,
+      "gpu_mem_mb_measured": 96.716796875,
+      "source": "latency=measured, memory=Eq.4 shape-inferred"
+    },
+    "CPU_only": {
+      "latency_mean_ms": 7.542050094343722,
+      "latency_p95_ms": 8.193695091176778,
+      "k_cores": 8,
+      "source": "measured"
+    },
+    "HC_Latency_Optimal": {
+      "latency_ms": 10.010382324218748,
+      "latency_reduction_pct": 38.604126700093246,
+      "gpu_mem_mb": 63.463004000000005,
+      "mem_reduction_pct": 36.288211660420046,
+      "k_star": 8,
+      "gpu_ops": 52,
+      "cpu_ops": 89,
+      "source": "theoretical (Algorithm 2 critical path)"
+    },
+    "HC_Memory_Optimal": {
+      "latency_ms": 9.011755859374995,
+      "latency_reduction_pct": 44.728922129848804,
+      "gpu_mem_mb": 0.232936,
+      "mem_reduction_pct": 99.76615085651054,
+      "k_star": 8,
+      "gpu_ops": 22,
+      "cpu_ops": 119,
+      "source": "theoretical (Algorithm 2 critical path)"
+    }
+  },
+  "paper_reference": {
+    "GPU_latency_ms": 59.3,
+    "GPU_mem_mb": 1643.0,
+    "LatOpt_latency_ms": 52.0,
+    "LatOpt_mem_mb": 948.1,
+    "MemOpt_latency_ms": 58.4,
+    "MemOpt_mem_mb": 629.0
+  },
+  "accuracy": 0.89348,
+  "f1_score": 0.893518333399976,
+  "profiling": {
+    "gpu_op_types_captured": 19,
+    "core_configs": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "k_star_lat": 8,
+    "k_star_mem": 8
+  }
+}
